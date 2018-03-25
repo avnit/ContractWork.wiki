@@ -995,5 +995,5 @@ plt.plot(beta_appl)
 
 
 
-![png](output_14_1.png)
+https://github.com/avnit/ContractWork/blob/master/output_14_1.png
 
