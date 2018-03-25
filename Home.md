@@ -987,13 +987,7 @@ import matplotlib.pyplot as plt
 plt.plot(beta_appl)
 ```
 
+![Graph](https://github.com/avnit/ContractWork/blob/master/output_14_1.png)
 
 
-
-    [<matplotlib.lines.Line2D at 0x1156074a8>]
-
-
-
-
-https://github.com/avnit/ContractWork/blob/master/output_14_1.png
 
